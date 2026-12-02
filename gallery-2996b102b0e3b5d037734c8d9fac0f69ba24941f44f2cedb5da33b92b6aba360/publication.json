@@ -1,0 +1,12 @@
+{
+  "schema": "atlantis-gallery-publication/1",
+  "approval_digest": "2996b102b0e3b5d037734c8d9fac0f69ba24941f44f2cedb5da33b92b6aba360",
+  "files": [
+    {
+      "file": "preview/egg.glb",
+      "bytes": 9047912,
+      "sha256": "17759b373c570ede28ee8ddb0c3442d30c5a1a2b1d1b96d16d126a3eb6b44dc4",
+      "destination": "creator-pages"
+    }
+  ]
+}
